@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prince Akor - Faculty Codehouse</title>
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; background: #f4f6f9; color: #333; line-height: 1.6; }
+    a { color: inherit; text-decoration: none; }
+    
+    header { background: #222; color: #fff; padding: 15px 0; text-align: center; position: relative; }
+    header img.logo { width: 60px; position: absolute; left: 20px; top: 10px; border-radius: 50%; }
+    header h1 { font-size: 2.2rem; margin-bottom: 5px; }
+    header p { font-size: 1rem; color: #ccc; }
+    nav { margin-top: 10px; }
+    nav a { margin: 0 10px; font-size: 0.9rem; color: #fff; }
+
+    section { padding: 50px 20px; max-width: 1000px; margin: auto; }
+    h2 { margin-bottom: 20px; font-size: 1.8rem; text-align: center; color: #222; }
+
+    .hero { text-align: center; padding: 60px 20px; background: #e9ecef; }
+    .hero img { width: 160px; border-radius: 50%; margin-bottom: 15px; border: 4px solid #0077cc; }
+    .hero h2 { font-size: 1.6rem; margin-bottom: 10px; }
+    .hero p { color: #555; }
+
+    .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+    .project { background: #fff; padding: 20px; border-radius: 10px; box-shadow: 0 2px 6px rgba(0,0,0,0.1); transition: transform 0.2s; }
+    .project:hover { transform: translateY(-5px); }
+    .project h3 { margin-bottom: 10px; color: #0077cc; }
+
+    .skills ul { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+    .skills li { background: #0077cc; color: #fff; padding: 6px 12px; border-radius: 5px; font-size: 0.9rem; }
+
+    /* Contact Section */
+    .contact { text-align: center; }
+    .contact-icons { 
+      display: flex; 
+      flex-wrap: wrap;
+      justify-content: center; 
+      gap: 20px; 
+      margin-top: 20px; 
+    }
+    .contact-icons a { 
+      font-size: 2rem; 
+      color: #444; 
+      transition: color 0.3s ease; 
+    }
+    /* Hover with brand colors */
+    .contact-icons a[title="YouTube"]:hover { color: #ff0000; }
+    .contact-icons a[title="TikTok"]:hover { color: #010101; }
+    .contact-icons a[title="WhatsApp"]:hover { color: #25d366; }
+    .contact-icons a[title="GitHub"]:hover { color: #171515; }
+    .contact-icons a[title="Facebook"]:hover { color: #1877f2; }
+    .contact-icons a[title="LinkedIn"]:hover { color: #0a66c2; }
+    .contact-icons a[title="Instagram"]:hover { color: #e1306c; }
+    .contact-icons a[title="Email"]:hover { color: #dd4b39; }
+
+    footer { text-align: center; padding: 20px; background: #222; color: #aaa; font-size: 0.9rem; margin-top: 20px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <!-- Logo -->
+    <img src="akor.png" alt="Logo" class="logo">
+    <h1>Prince Akor</h1>
+    <p>Founder — Faculty Codehouse | Frontend Developer</p>
+    <nav>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <!-- Profile Image -->
+    <img src="image.jpg" alt="Prince Akor">
+    <h2>Hello, I’m Prince Akor</h2>
+    <p>Passionate about web development, creating solutions, and teaching code at Faculty Codehouse.</p>
+  </section>
+
+  <section id="projects">
+    <h2>Featured Projects</h2>
+    <div class="projects">
+      <div class="project">
+        <h3>Portfolio Website</h3>
+        <p>A personal responsive portfolio built with HTML & CSS to showcase my work and skills.</p>
+        <a href="https://github.com/facultycodehouse-del" target="_blank">View GitHub →</a>
+      </div>
+      <div class="project">
+        <h3>Faculty Codehouse</h3>
+        <p>An initiative to teach and share coding skills with the community through social platforms.</p>
+        <a href="https://tiktok.com/@facultycodehouse" target="_blank">TikTok Page →</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+      <li>Git & GitHub</li>
+      <li>Responsive Design</li>
+      <li>Community Teaching</li>
+    </ul>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <div class="contact-icons">
+      <a href="mailto:facultycodehouse@gmail.com" target="_blank" title="Email"><i class="fas fa-envelope"></i></a>
+      <a href="https://wa.me/233575752209" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+      <a href="https://github.com/facultycodehouse-del" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+      <a href="https://youtube.com/@facultycodehouse" target="_blank" title="YouTube"><i class="fab fa-youtube"></i></a>
+      <a href="https://tiktok.com/@facultycodehouse" target="_blank" title="TikTok"><i class="fab fa-tiktok"></i></a>
+      <a href="https://facebook.com/facultycodehouse" target="_blank" title="Facebook"><i class="fab fa-facebook"></i></a>
+      <a href="https://linkedin.com/in/prince-akor" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+      <a href="https://instagram.com/faculty_codehouse" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Prince Akor — Faculty Codehouse. Built with ❤️
+  </footer>
+
+</body>
+</html>
